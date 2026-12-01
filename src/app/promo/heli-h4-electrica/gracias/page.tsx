@@ -15,7 +15,7 @@ export default function GraciasH4ElectricaPage() {
       productSlug="heli-h4-electrica"
       productName="Grúa Horquilla Eléctrica HELI Serie H4 (2.5/3.5T)"
       productImage="/assets/promo/heli-h4-electrica-hero.webp"
-      productTagline="HELI H4 · Eléctrica · 12 cuotas precio contado"
+      productTagline="HELI H4 · Litio-ion 80V · 12 cuotas precio contado"
     />
   );
 }

@@ -12,6 +12,8 @@ import {
   Monitor,
   UnfoldVertical,
   Flame,
+  Battery,
+  BatteryCharging,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
 
@@ -79,17 +81,30 @@ function Hero() {
 
         <div className="mt-8 grid flex-1 grid-cols-1 items-center gap-8 lg:mt-0 lg:grid-cols-2">
           <motion.div style={{ y: textY }} className="relative z-10 order-2 lg:order-1">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.2 }}
-              className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5"
-            >
-              <Flame className="h-3.5 w-3.5 text-heli-yellow" />
-              <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Precio Especial por el mes de diciembre
-              </span>
-            </motion.div>
+            <div className="flex flex-wrap items-center gap-2">
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.2 }}
+                className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5"
+              >
+                <Flame className="h-3.5 w-3.5 text-heli-yellow" />
+                <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
+                  Precio Especial por el mes de diciembre
+                </span>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.25 }}
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5"
+              >
+                <Battery className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
+                  CDD15J-LI · Litio-ion 24V
+                </span>
+              </motion.div>
+            </div>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
@@ -115,8 +130,8 @@ function Hero() {
               Apilador eléctrico versátil{" "}
               <strong className="text-white">CDD15J-LI</strong>. Capacidad{" "}
               <strong className="text-white">1.500 kg</strong>, altura{" "}
-              <strong className="text-white">3.500 mm</strong> y motor eléctrico{" "}
-              <strong className="text-white">24V</strong>.
+              <strong className="text-white">3.500 mm</strong> y batería{" "}
+              <strong className="text-white">Litio-ion 24V</strong>.
             </motion.p>
 
             <motion.div
@@ -166,7 +181,7 @@ function Hero() {
             <div className="relative h-full w-full overflow-hidden rounded-3xl">
               <Image
                 src={PRODUCT_IMAGE_HERO}
-                alt="Apilador eléctrico HELI CDD15J-LI, vista 3/4 en bodega"
+                alt="Apilador eléctrico de litio HELI CDD15J-LI, vista 3/4 en bodega"
                 fill
                 priority
                 quality={90}
@@ -174,6 +189,23 @@ function Hero() {
                 sizes="(max-width: 1024px) 72vw, 28rem"
               />
             </div>
+
+            <motion.div
+              initial={{ scale: 0, rotate: -10 }}
+              animate={{ scale: 1, rotate: -8 }}
+              transition={{ delay: 1, type: "spring", stiffness: 200 }}
+              className="absolute right-0 top-2 sm:right-2 sm:top-4"
+            >
+              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl sm:h-32 sm:w-32">
+                <BatteryCharging className="h-5 w-5 sm:h-6 sm:w-6" />
+                <span className="font-heading text-base leading-none sm:text-lg">
+                  LITIO
+                </span>
+                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
+                  Litio-ion 24V
+                </span>
+              </div>
+            </motion.div>
           </motion.div>
         </div>
       </div>
@@ -193,9 +225,9 @@ const features = [
     desc: "Elevación de 3.500 mm.",
   },
   {
-    icon: Zap,
-    title: "Motor eléctrico 24V",
-    desc: "Motor eléctrico de 24V.",
+    icon: Battery,
+    title: "Batería Litio-ion 24V",
+    desc: "Batería de litio y motor eléctrico de 24V.",
   },
   {
     icon: UnfoldVertical,
