@@ -215,11 +215,11 @@ function Hero() {
               className="mt-6 inline-flex flex-col gap-1 rounded-2xl border border-heli-red/30 bg-gradient-to-br from-heli-red/20 via-heli-red/10 to-transparent p-5 backdrop-blur"
             >
               <span className="text-xs font-bold uppercase tracking-widest text-heli-red-light">
-                Precio promocional
+                Precio Especial por el mes de diciembre
               </span>
               <div className="flex items-baseline gap-2">
                 <span className="font-heading text-[clamp(2.5rem,5vw,4rem)] leading-none text-white">
-                  $990.000
+                  $950.000
                 </span>
                 <span className="text-base font-bold text-steel-300">
                   + IVA
@@ -803,7 +803,7 @@ function ConversionForm() {
 
             <p className="mt-5 text-base leading-relaxed text-steel-300">
               Solo <strong className="text-white">15 unidades disponibles</strong>{" "}
-              a precio promocional. Cuando se acaben, vuelve al precio regular.
+              al Precio Especial por el mes de diciembre. Cuando se acaben, vuelve al precio regular.
               Completa el formulario y te contactamos en menos de{" "}
               <strong className="text-white">2 horas hábiles</strong>.
             </p>

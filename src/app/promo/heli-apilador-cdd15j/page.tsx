@@ -4,13 +4,13 @@ import PromoLanding from "./PromoLanding";
 export const metadata: Metadata = {
   title: "Apilador Eléctrico HELI CDD15J-LI — $1.990.000 + IVA",
   description:
-    "Apilador eléctrico HELI CDD15J-LI. Capacidad 1.500 kg, altura 3.500 mm y motor eléctrico 24V. Mástil de alta elevación, horquillas ajustables y pantalla de diagnóstico. $1.990.000 + IVA. Precio especial durante noviembre. El precio aplica con entrega en la sucursal HELI Santiago. El envío a regiones tiene otro valor.",
+    "Apilador eléctrico HELI CDD15J-LI. Capacidad 1.500 kg, altura 3.500 mm y motor eléctrico 24V. Mástil de alta elevación, horquillas ajustables y pantalla de diagnóstico. $1.990.000 + IVA. Precio Especial por el mes de diciembre. El precio aplica con entrega en la sucursal HELI Santiago. El envío a regiones tiene otro valor.",
   alternates: { canonical: "/promo/heli-apilador-cdd15j" },
   robots: { index: false, follow: true },
   openGraph: {
     title: "Apilador HELI CDD15J-LI · $1.990.000 + IVA",
     description:
-      "1.500 kg, altura 3.500 mm, motor eléctrico 24V. Precio especial durante noviembre.",
+      "1.500 kg, altura 3.500 mm, motor eléctrico 24V. Precio Especial por el mes de diciembre.",
     type: "website",
     url: "https://heliforklift.cl/promo/heli-apilador-cdd15j",
     images: [
