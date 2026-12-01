@@ -187,17 +187,30 @@ function Hero() {
         <div className="mt-8 grid flex-1 grid-cols-1 items-center gap-8 lg:mt-0 lg:grid-cols-2">
           {/* Texto */}
           <motion.div style={{ y: textY }} className="relative z-10 order-2 lg:order-1">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.2 }}
-              className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5"
-            >
-              <Flame className="h-3.5 w-3.5 text-heli-yellow" />
-              <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Oferta especial · 12 cuotas precio contado
-              </span>
-            </motion.div>
+            <div className="flex flex-wrap items-center gap-2">
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.2 }}
+                className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5"
+              >
+                <Flame className="h-3.5 w-3.5 text-heli-yellow" />
+                <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
+                  Oferta especial · 12 cuotas precio contado
+                </span>
+              </motion.div>
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.25 }}
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5"
+              >
+                <Battery className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
+                  Litio-ion 80V
+                </span>
+              </motion.div>
+            </div>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
