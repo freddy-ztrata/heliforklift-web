@@ -28,12 +28,10 @@ import HapeeForm from "@/components/shared/HapeeForm";
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-electrica-hero.webp";
 const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-electrica-side.webp"; // con cargador de litio
 
-const OFFER_PRICE = "$17.990.000";
 const OFFER_STOCK = "10 unidades o hasta agotar stock";
-const OFFER_VALIDITY = "válido del 01 al 30 de noviembre";
 
 // ============================================================
-// OFFER STRIP — precio, stock y vigencia de noviembre
+// OFFER STRIP — cotización (sin precio publicado) y stock
 // ============================================================
 function OfferStrip() {
   return (
@@ -43,10 +41,10 @@ function OfferStrip() {
       </div>
       <div>
         <p className="font-heading text-lg leading-none text-white sm:text-xl">
-          {OFFER_PRICE} <span className="text-base text-heli-yellow">+ IVA</span>
+          Cotiza tu precio
         </p>
         <p className="mt-1 text-xs text-steel-300">
-          {OFFER_STOCK} · {OFFER_VALIDITY}
+          {OFFER_STOCK} · Respuesta en menos de 2 horas hábiles
         </p>
       </div>
     </div>
@@ -84,7 +82,7 @@ function Hero() {
       />
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl flex-col px-4 py-6 sm:px-6 lg:px-8">
-        {/* Top bar — logo + vigencia (sin contador) */}
+        {/* Top bar — logo + stock (sin contador) */}
         <motion.div
           initial={{ y: -20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -108,7 +106,7 @@ function Hero() {
           <div className="flex items-center gap-3 rounded-full border border-heli-red/30 bg-heli-red/10 px-4 py-2 backdrop-blur">
             <CalendarDays className="h-4 w-4 text-heli-red-light" />
             <span className="text-xs font-bold uppercase tracking-wider text-white">
-              Válido del 01 al 30 de noviembre
+              Stock disponible en Chile
             </span>
           </div>
         </motion.div>
@@ -125,7 +123,7 @@ function Hero() {
             >
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Oferta noviembre · {OFFER_PRICE} + IVA
+                Cotiza tu precio
               </span>
             </motion.div>
 
@@ -212,7 +210,7 @@ function Hero() {
               </div>
             </motion.div>
 
-            {/* Offer strip — precio de noviembre */}
+            {/* Offer strip — cotización */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -234,7 +232,7 @@ function Hero() {
                 className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-heli-red px-10 py-4 text-base font-bold uppercase tracking-wider text-white shadow-[0_0_30px_rgba(206,20,45,0.4)] transition-all hover:shadow-[0_0_40px_rgba(206,20,45,0.7)] hover:-translate-y-0.5"
               >
                 <span className="absolute inset-0 bg-gradient-to-r from-heli-red-dark via-heli-red to-heli-red-light opacity-0 transition-opacity group-hover:opacity-100" />
-                <span className="relative">Cotizar a {OFFER_PRICE} + IVA</span>
+                <span className="relative">Cotizar ahora</span>
                 <Zap className="relative h-4 w-4" />
               </a>
             </motion.div>
@@ -245,7 +243,7 @@ function Hero() {
               transition={{ delay: 0.8 }}
               className="mt-4 text-xs font-bold uppercase tracking-widest text-heli-red-light"
             >
-              {OFFER_STOCK} · {OFFER_VALIDITY}
+              {OFFER_STOCK}
             </motion.p>
           </motion.div>
 
@@ -279,16 +277,13 @@ function Hero() {
             >
               <div className="flex h-28 w-28 flex-col items-center justify-center rounded-full bg-heli-red px-2 text-center text-white shadow-2xl sm:h-36 sm:w-36">
                 <span className="text-[9px] font-bold uppercase tracking-widest sm:text-[10px]">
-                  Noviembre
+                  Serie H4
                 </span>
-                <span className="font-heading mt-1 text-sm leading-none sm:text-lg">
-                  {OFFER_PRICE}
+                <span className="font-heading mt-1 text-2xl leading-none sm:text-3xl">
+                  2.5T
                 </span>
                 <span className="mt-1 text-[10px] font-bold uppercase tracking-wider">
-                  + IVA
-                </span>
-                <span className="mt-1 text-[8px] font-semibold uppercase leading-tight tracking-wide text-white/90 sm:text-[9px]">
-                  10 un. · 01 al 30
+                  Eléctrica
                 </span>
               </div>
             </motion.div>
@@ -604,15 +599,15 @@ function Showcase() {
 }
 
 // ============================================================
-// BENEFITS — 4 grandes diferenciadores (precio de noviembre)
+// BENEFITS — 4 grandes diferenciadores
 // ============================================================
 const benefits = [
   {
     icon: Banknote,
-    title: "$17.990.000 + IVA",
-    desc: "Precio promocional de tu grúa eléctrica H4 2.5T. 10 unidades o hasta agotar stock. Válido del 01 al 30 de noviembre.",
-    stat: "01–30",
-    statLabel: "noviembre",
+    title: "Cotiza tu precio",
+    desc: "Pide la cotización de tu grúa eléctrica H4 2.5T y un ejecutivo te responde en menos de 2 horas hábiles. 10 unidades o hasta agotar stock.",
+    stat: "< 2 h",
+    statLabel: "de respuesta",
   },
   {
     icon: ShieldCheck,
@@ -631,7 +626,7 @@ const benefits = [
   {
     icon: Truck,
     title: "Entrega inmediata",
-    desc: "Stock disponible en Chile para entrega rápida. 10 unidades o hasta agotar stock, válido del 01 al 30 de noviembre.",
+    desc: "Stock disponible en Chile para entrega rápida. 10 unidades o hasta agotar stock.",
     stat: "10 un.",
     statLabel: "o hasta agotar stock",
   },
@@ -798,7 +793,7 @@ function ConversionForm() {
             <div className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5">
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Válido del 01 al 30 de noviembre
+                Stock disponible en Chile
               </span>
             </div>
 
@@ -809,9 +804,8 @@ function ConversionForm() {
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-steel-300">
-              Cotiza hoy tu grúa eléctrica HELI Serie H4 2.5T a{" "}
-              <strong className="text-white">{OFFER_PRICE} + IVA</strong>.{" "}
-              {OFFER_STOCK}, {OFFER_VALIDITY}. Completa el formulario y te
+              Cotiza hoy tu grúa eléctrica HELI Serie H4 2.5T.{" "}
+              {OFFER_STOCK}. Completa el formulario y te
               contactamos en menos de{" "}
               <strong className="text-white">2 horas hábiles</strong>.
             </p>
@@ -820,7 +814,7 @@ function ConversionForm() {
               {[
                 {
                   icon: Banknote,
-                  text: `${OFFER_PRICE} + IVA · ${OFFER_STOCK} · ${OFFER_VALIDITY}`,
+                  text: `Cotización sin compromiso · ${OFFER_STOCK}`,
                 },
                 {
                   icon: Zap,
@@ -978,7 +972,7 @@ function FloatingCTA() {
           className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-heli-red text-sm font-bold uppercase tracking-wider text-white shadow-[0_0_20px_rgba(206,20,45,0.4)]"
         >
           <Zap className="h-4 w-4" />
-          Cotizar a {OFFER_PRICE} + IVA
+          Cotizar ahora
         </a>
       </motion.div>
 
@@ -1000,7 +994,7 @@ function FloatingCTA() {
           <span className="absolute inset-0 animate-ping rounded-full bg-heli-red/40" />
           <span className="absolute inset-0 bg-gradient-to-r from-heli-red-dark via-heli-red to-heli-red-light opacity-0 transition-opacity group-hover:opacity-100" />
           <Zap className="relative h-5 w-5" />
-          <span className="relative">Cotizar a {OFFER_PRICE} + IVA</span>
+          <span className="relative">Cotizar ahora</span>
         </a>
       </motion.div>
     </>

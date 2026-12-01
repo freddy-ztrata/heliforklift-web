@@ -87,7 +87,7 @@ function Hero() {
             >
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Precio especial durante noviembre
+                Precio Especial por el mes de diciembre
               </span>
             </motion.div>
 
@@ -297,7 +297,7 @@ function ConversionForm() {
             <div className="inline-flex items-center gap-2 rounded-full border border-heli-yellow/30 bg-heli-yellow/10 px-3 py-1.5">
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Precio especial durante noviembre
+                Precio Especial por el mes de diciembre
               </span>
             </div>
             <h2 className="font-heading mt-4 text-[clamp(2rem,5vw,4rem)] leading-none text-white">

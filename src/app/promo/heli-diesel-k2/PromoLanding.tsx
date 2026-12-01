@@ -26,8 +26,8 @@ import {
 import { cn } from "@/lib/utils";
 import HapeeForm from "@/components/shared/HapeeForm";
 
-const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-hero.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-side.webp";
+const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd25.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-cpcd25.webp";
 
 // ============================================================
 // COUNTDOWN — sentido de urgencia
