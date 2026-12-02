@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "https://heliforklift.cl/promo/heli-h4-electrica",
     images: [
       {
-        url: "/assets/promo/heli-h4-electrica-hero.webp",
+        url: "/assets/promo/heli-h4-electrica-hero-dic26.webp",
         width: 1200,
         height: 630,
         alt: "Grúa Horquilla Eléctrica HELI Serie H4 — Litio-ion 80V, 2.5 a 3.5 toneladas",

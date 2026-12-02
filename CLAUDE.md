@@ -128,9 +128,9 @@ LP de marca completa para campañas **always-on de Google Ads** (NO Meta). `robo
 **Imágenes en `public/assets/promo/`** (no en `legacy/products/`), todas `.webp`:
 - `heli-gasolina-35-front.webp` + `heli-gasolina-35-side.webp`
 - `heli-diesel-k2-front.webp` + `heli-diesel-k2-side.webp` + `heli-diesel-k2-hero.webp`
-- `heli-diesel-k2-25t-hero.webp` + `-side.webp`; `heli-transpaleta-cbd1520-hero.webp` + `-side.webp`
+- `heli-diesel-k2-25t-hero.webp` + `-side.webp`; `heli-transpaleta-cbd1520-hero-dic26.webp` + `-side-dic26.webp` (las versiones sin sufijo quedan en el repo; las landings usan `-dic26` para saltar la caché immutable de `/assets/promo`)
 - `heli-combustion-g3-hero.webp` (modelo 70 / 7&10 TON, fondo recortado vía flood-fill sharp **lossless** desde `legacy/products/g3-series-5-10t-combustion.webp` que venía con fondo blanco) + `heli-combustion-g3-side.webp` (modelo 55 / 5 TON, re-encode lossless de `g3-series-4-5.5t-combustion.webp`)
-- `heli-h4-electrica-hero.webp` + `heli-h4-electrica-side.webp` (re-encode **lossless** de `legacy/products/h4-series-1-5-3-8-ton-gallery-{1,2}.webp` que ya eran transparentes; el side es la vista con el cargador de litio)
+- `heli-h4-electrica-hero-dic26.webp` + `heli-h4-electrica-side-dic26.webp` (las landings usan `-dic26`; las versiones sin sufijo quedan en el repo. El side actual es la toma 3/4 que dice 25, no la vista con cargador de litio)
 - 2.5T (gasolina) usa imágenes existentes en `legacy/products/g3-series-2-3.5t-gas-nobg.webp`
 - **Nota cutout:** exportar siempre los recortes con `webp({ lossless: true, alphaQuality: 100 })`. El WebP lossy con alpha hace que el optimizador de Next (al re-encodear a AVIF) "filtre" de vuelta el fondo blanco → halo/recuadro visible. Lossless lo evita.
 

@@ -371,7 +371,7 @@ const fleet = [
   { img: "/assets/cotiza/fleet-telescopico.webp", label: "Telescópico", tag: "Alcance" },
   { img: "/assets/promo/heli-combustion-g3-hero.webp", label: "Combustión G3", tag: "5–10 ton" },
   { img: "/assets/cotiza/fleet-todoterreno.webp", label: "Todo Terreno", tag: "Exteriores" },
-  { img: "/assets/promo/heli-h4-electrica-hero.webp", label: "Eléctrica H4", tag: "80V" },
+  { img: "/assets/promo/heli-h4-electrica-hero-dic26.webp", label: "Eléctrica H4", tag: "80V" },
 ];
 
 function FleetCard({ item }: { item: (typeof fleet)[number] }) {
@@ -618,7 +618,7 @@ const featuredOffers = [
     eyebrow: "Transpaleta eléctrica",
     name: "HELI CBD15/20",
     tagline: "Movimiento ágil de pallets en bodega, retail y logística interior.",
-    image: "/assets/promo/heli-transpaleta-cbd1520-hero.webp",
+    image: "/assets/promo/heli-transpaleta-cbd1520-hero-dic26.webp",
     offer: "100% eléctrica · hasta 2 toneladas",
     specs: [
       "Capacidad hasta 2.000 kg",
@@ -646,7 +646,7 @@ const featuredOffers = [
     eyebrow: "Grúa eléctrica Serie H4",
     name: "Litio-ion 80V · 2.5–3.5 TON",
     tagline: "Cero emisiones, silenciosa y lista para operar en múltiples turnos.",
-    image: "/assets/promo/heli-h4-electrica-hero.webp",
+    image: "/assets/promo/heli-h4-electrica-hero-dic26.webp",
     offer: "12 cuotas al precio de contado",
     specs: [
       "2.5 a 3.5 toneladas",

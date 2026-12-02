@@ -101,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date("2026-11-01T00:00:00Z"),
       changeFrequency: "monthly",
       priority: 0.8,
-      images: [absoluteImg("/assets/promo/heli-h4-electrica-hero.webp")],
+      images: [absoluteImg("/assets/promo/heli-h4-electrica-hero-dic26.webp")],
     },
     {
       url: `${baseUrl}/promo/heli-combustion-h3`,
