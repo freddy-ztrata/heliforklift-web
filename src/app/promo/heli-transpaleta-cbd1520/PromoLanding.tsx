@@ -27,8 +27,8 @@ import {
 import { cn } from "@/lib/utils";
 import HapeeForm from "@/components/shared/HapeeForm";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-transpaleta-cbd1520-side-dic26.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
 
 // ============================================================
 // COUNTDOWN — sentido de urgencia

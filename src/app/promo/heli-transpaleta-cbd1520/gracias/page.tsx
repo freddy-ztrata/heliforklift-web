@@ -14,7 +14,7 @@ export default function GraciasTranspaletaCBD1520Page() {
     <PromoThankYou
       productSlug="heli-transpaleta-cbd1520"
       productName="Transpaleta eléctrica HELI CBD20-BLIH (2 toneladas)"
-      productImage="/assets/promo/heli-transpaleta-cbd1520-hero-dic26.webp"
+      productImage="/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp"
       productTagline="Transpaleta · Litio-ion 24V · 2 t"
     />
   );

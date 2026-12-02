@@ -128,7 +128,7 @@ LP de marca completa para campañas **always-on de Google Ads** (NO Meta). `robo
 **Imágenes en `public/assets/promo/`** (no en `legacy/products/`), todas `.webp`:
 - `heli-gasolina-35-front.webp` + `heli-gasolina-35-side.webp`
 - `heli-diesel-k2-front.webp` + `heli-diesel-k2-side.webp` + `heli-diesel-k2-hero.webp`
-- `heli-diesel-k2-25t-hero.webp` + `-side.webp`; `heli-transpaleta-cbd1520-hero-dic26.webp` + `-side-dic26.webp` (las versiones sin sufijo quedan en el repo; las landings usan `-dic26` para saltar la caché immutable de `/assets/promo`)
+- `heli-diesel-k2-25t-hero.webp` + `-side.webp`; `heli-transpaleta-cbd1520-hero-dic26b.webp` (landing, lateral, gracias y og:image; PNG con alfa de Matilde, para que se lea el H20 y no quede recuadro blanco en el mango). Las versiones anteriores quedan en el repo.
 - `heli-combustion-g3-hero.webp` (modelo 70 / 7&10 TON, fondo recortado vía flood-fill sharp **lossless** desde `legacy/products/g3-series-5-10t-combustion.webp` que venía con fondo blanco) + `heli-combustion-g3-side.webp` (modelo 55 / 5 TON, re-encode lossless de `g3-series-4-5.5t-combustion.webp`)
 - `heli-h4-electrica-hero-dic26.webp` + `heli-h4-electrica-side-dic26.webp` (las landings usan `-dic26`; las versiones sin sufijo quedan en el repo. El side actual es la toma 3/4 que dice 25, no la vista con cargador de litio)
 - 2.5T (gasolina) usa imágenes existentes en `legacy/products/g3-series-2-3.5t-gas-nobg.webp`

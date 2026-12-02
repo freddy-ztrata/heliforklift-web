@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "https://heliforklift.cl/promo/heli-transpaleta-cbd1520",
     images: [
       {
-        url: "/assets/promo/heli-transpaleta-cbd1520-hero-dic26.webp",
+        url: "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp",
         width: 1200,
         height: 630,
         alt: "Transpaleta eléctrica HELI CBD20-BLIH — 2 toneladas",
