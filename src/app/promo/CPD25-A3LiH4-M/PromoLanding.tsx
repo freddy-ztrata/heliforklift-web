@@ -25,8 +25,8 @@ import {
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-electrica-hero.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-electrica-side.webp"; // con cargador de litio
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-electrica-hero-dic26.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-electrica-side-dic26.webp";
 
 const OFFER_STOCK = "10 unidades o hasta agotar stock";
 
