@@ -56,7 +56,7 @@ export default function K2LowCostPromo() {
           Promo Low Cost K2
         </p>
         <h2 className="font-heading mt-2 text-[clamp(2rem,5vw,3.5rem)] leading-none text-white">
-          PRECIOS DE NOVIEMBRE
+          PRECIOS DE DICIEMBRE
         </h2>
         <p className="mt-3 max-w-2xl text-base text-steel-300">
           Dos modelos diésel de la serie K2, con precios + IVA. Cotiza el
