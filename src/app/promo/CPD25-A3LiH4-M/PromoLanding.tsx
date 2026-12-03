@@ -623,7 +623,7 @@ const benefits = [
   {
     icon: ShieldCheck,
     title: "Respaldo HELI #1 mundial",
-    desc: "HELI es el fabricante de grúas horquilla #1 a nivel mundial, con más de 67 años de experiencia y presencia en 180+ países.",
+    desc: "HELI es el fabricante de grúas horquilla #1 a nivel mundial, con más de 67 años de experiencia y sucursales en Santiago, Antofagasta y Copiapó.",
     stat: "+67 años",
     statLabel: "de experiencia",
   },

@@ -5,19 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
 import {
-  Weight,
-  ArrowUpDown,
   Zap,
-  Move,
   Monitor,
-  UnfoldVertical,
+  Gauge,
+  RotateCw,
+  Droplets,
+  Hand,
   Flame,
   Battery,
   BatteryCharging,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero-dic26c.webp";
 const GALLERY = [
   {
     src: "/assets/promo/heli-apilador-cdd15j-lateral.webp",
@@ -178,14 +178,15 @@ function Hero() {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className="relative order-1 aspect-[5/6] w-[min(72vw,16rem)] justify-self-center sm:w-[min(60vw,20rem)] lg:order-2 lg:w-full lg:max-w-md lg:justify-self-end"
           >
+            <div className="absolute inset-0 rounded-full bg-heli-red/25 blur-[100px]" />
             <div className="relative h-full w-full overflow-hidden rounded-3xl">
               <Image
                 src={PRODUCT_IMAGE_HERO}
-                alt="Apilador eléctrico de litio HELI CDD15J-LI, vista 3/4 en bodega"
+                alt="Apilador eléctrico de litio HELI CDD15J-LI, vista 3/4"
                 fill
                 priority
                 quality={90}
-                className="object-contain object-center"
+                className="object-contain object-center drop-shadow-[0_30px_60px_rgba(206,20,45,0.5)]"
                 sizes="(max-width: 1024px) 72vw, 28rem"
               />
             </div>
@@ -215,35 +216,42 @@ function Hero() {
 
 const features = [
   {
-    icon: Weight,
-    title: "Capacidad 1.500 kg",
-    desc: "Apilador eléctrico CDD15J-LI de 1.500 kg.",
+    icon: Gauge,
+    title: "Bomba de elevación potente",
+    desc: "Bomba de alta potencia y gran eficiencia para elevar la carga con fuerza y sin esfuerzo.",
   },
   {
-    icon: ArrowUpDown,
-    title: "Altura 3.500 mm",
-    desc: "Elevación de 3.500 mm.",
+    icon: RotateCw,
+    title: "Giro corto y buena visión",
+    desc: "El accionamiento lateral reduce el radio de giro y da una visión amplia para maniobrar en pasillos angostos.",
   },
   {
-    icon: Battery,
-    title: "Batería Litio-ion 24V",
-    desc: "Batería de litio y motor eléctrico de 24V.",
+    icon: Zap,
+    title: "Motor magnético de bajo consumo",
+    desc: "Motor de imán permanente: pequeño, liviano y con bajo consumo de energía.",
   },
   {
-    icon: UnfoldVertical,
-    title: "Mástil de alta elevación",
-    desc: "Mástil de alta elevación.",
-  },
-  {
-    icon: Move,
-    title: "Horquillas ajustables",
-    desc: "Horquillas ajustables.",
+    icon: Droplets,
+    title: "Interruptor a prueba de agua",
+    desc: "Conmutador de velocidad lenta alemán, resistente a ambientes fríos, húmedos y con polvo.",
   },
   {
     icon: Monitor,
-    title: "Pantalla de diagnóstico",
-    desc: "Pantalla de diagnóstico.",
+    title: "Medidor LED de 4 colores",
+    desc: "Indicador de batería con cuatro colores para leer la carga de forma simple y rápida.",
   },
+  {
+    icon: Hand,
+    title: "Palanca ergonómica",
+    desc: "Palanca extra larga con botón de elevación, llave y medidor al alcance. Más comodidad y control de velocidad más preciso.",
+  },
+];
+
+const stats = [
+  { value: "1.500 kg", label: "Capacidad" },
+  { value: "3.500 mm", label: "Altura" },
+  { value: "24V", label: "Litio-ion" },
+  { value: "3", label: "Sucursales en Chile" },
 ];
 
 function FeaturesGrid() {
@@ -260,11 +268,17 @@ function FeaturesGrid() {
           className="mx-auto max-w-3xl text-center"
         >
           <p className="text-sm font-bold uppercase tracking-widest text-heli-red-light">
-            Especificaciones
+            Tecnología HELI
           </p>
           <h2 className="font-heading mt-3 text-[clamp(2rem,5vw,3.5rem)] leading-none text-white">
-            CDD15J-LI
+            PENSADO PARA
+            <br />
+            <span className="text-heli-red">TRABAJAR MEJOR</span>
           </h2>
+          <p className="mt-4 text-base text-steel-400">
+            Un apilador compacto, ágil y cómodo de operar, con batería de litio
+            libre de mantenimiento.
+          </p>
         </motion.div>
 
         <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -284,6 +298,27 @@ function FeaturesGrid() {
             </motion.div>
           ))}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.6 }}
+          className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-6"
+        >
+          {stats.map((s) => (
+            <div
+              key={s.label}
+              className="rounded-2xl border border-white/[0.08] bg-steel-900/50 p-4 text-center backdrop-blur sm:p-6"
+            >
+              <p className="font-heading text-2xl text-heli-red sm:text-4xl">
+                {s.value}
+              </p>
+              <p className="mt-1 text-[10px] font-bold uppercase tracking-widest text-steel-400 sm:text-xs">
+                {s.label}
+              </p>
+            </div>
+          ))}
+        </motion.div>
       </div>
     </section>
   );

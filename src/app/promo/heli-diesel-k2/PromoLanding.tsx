@@ -23,7 +23,6 @@ import {
   Building2,
   Fuel,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
 import HapeeForm from "@/components/shared/HapeeForm";
 
 const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd25.webp";
@@ -59,38 +58,6 @@ function useCountdown(targetHours: number) {
   }, [targetHours]);
 
   return time;
-}
-
-// ============================================================
-// STOCK COUNTER — visualización de escasez (15 unidades)
-// ============================================================
-function StockCounter() {
-  const totalStock = 15;
-  const remainingStock = 11;
-
-  return (
-    <div className="flex flex-col items-center gap-2">
-      <div className="flex flex-wrap justify-center gap-1">
-        {Array.from({ length: totalStock }).map((_, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: i * 0.06 }}
-            className={cn(
-              "h-2 w-5 rounded-full transition-all",
-              i < remainingStock
-                ? "bg-heli-red shadow-[0_0_12px_rgba(206,20,45,0.6)]"
-                : "bg-steel-700"
-            )}
-          />
-        ))}
-      </div>
-      <p className="text-xs font-bold uppercase tracking-widest text-heli-red-light">
-        Solo {remainingStock} de {totalStock} disponibles
-      </p>
-    </div>
-  );
 }
 
 // ============================================================
@@ -255,15 +222,6 @@ function Hero() {
               </a>
             </motion.div>
 
-            {/* Stock counter */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-              className="mt-6"
-            >
-              <StockCounter />
-            </motion.div>
           </motion.div>
 
           {/* Imagen */}
@@ -598,7 +556,7 @@ function Showcase() {
             { value: "2.500 kg", label: "Capacidad" },
             { value: "4.700", label: "Altura mm" },
             { value: "Quanchai", label: "Motor" },
-            { value: "180+", label: "Países" },
+            { value: "3", label: "Sucursales en Chile" },
           ].map((s) => (
             <div
               key={s.label}

@@ -24,7 +24,6 @@ import {
   Sparkles,
   Wrench,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
 import HapeeForm from "@/components/shared/HapeeForm";
 
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
@@ -60,38 +59,6 @@ function useCountdown(targetHours: number) {
   }, [targetHours]);
 
   return time;
-}
-
-// ============================================================
-// STOCK COUNTER — visualización de escasez (15 unidades)
-// ============================================================
-function StockCounter() {
-  const totalStock = 15;
-  const remainingStock = 12;
-
-  return (
-    <div className="flex flex-col items-center gap-2">
-      <div className="flex flex-wrap justify-center gap-1">
-        {Array.from({ length: totalStock }).map((_, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: i * 0.06 }}
-            className={cn(
-              "h-2 w-5 rounded-full transition-all",
-              i < remainingStock
-                ? "bg-heli-red shadow-[0_0_12px_rgba(206,20,45,0.6)]"
-                : "bg-steel-700"
-            )}
-          />
-        ))}
-      </div>
-      <p className="text-xs font-bold uppercase tracking-widest text-heli-red-light">
-        Solo {remainingStock} de {totalStock} disponibles
-      </p>
-    </div>
-  );
 }
 
 // ============================================================
@@ -251,15 +218,6 @@ function Hero() {
               </a>
             </motion.div>
 
-            {/* Stock counter */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-              className="mt-6"
-            >
-              <StockCounter />
-            </motion.div>
           </motion.div>
 
           {/* Imagen */}
@@ -284,21 +242,34 @@ function Hero() {
               />
             </div>
 
-            {/* Badge flotante — verde litio */}
+            {/* Badge flotante — verde litio (grande y destacado) */}
             <motion.div
               initial={{ scale: 0, rotate: -10 }}
               animate={{ scale: 1, rotate: -8 }}
               transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
+              className="absolute -right-1 top-0 sm:right-2 sm:top-4 lg:-right-4"
             >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl sm:h-32 sm:w-32">
-                <BatteryCharging className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  LITIO
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Litio-ion 24V
-                </span>
+              <div className="relative">
+                <motion.span
+                  aria-hidden
+                  animate={{ scale: [1, 1.18, 1], opacity: [0.55, 0, 0.55] }}
+                  transition={{ duration: 2.4, repeat: Infinity }}
+                  className="absolute inset-0 rounded-full bg-emerald-400/60"
+                />
+                <div className="relative flex h-32 w-32 flex-col items-center justify-center rounded-full bg-gradient-to-br from-emerald-300 via-emerald-500 to-emerald-700 p-1.5 text-white shadow-[0_0_50px_rgba(16,185,129,0.65)] sm:h-44 sm:w-44 lg:h-52 lg:w-52">
+                  <div className="flex h-full w-full flex-col items-center justify-center rounded-full border-2 border-dashed border-white/70 bg-emerald-600/40 backdrop-blur-sm">
+                    <BatteryCharging className="h-6 w-6 sm:h-9 sm:w-9 lg:h-11 lg:w-11" />
+                    <span className="font-heading mt-0.5 text-[2.6rem] leading-none tracking-tight drop-shadow sm:text-6xl lg:text-7xl">
+                      24V
+                    </span>
+                    <span className="font-heading text-sm leading-none tracking-wider sm:mt-1 sm:text-xl lg:text-2xl">
+                      LITIO-ION
+                    </span>
+                    <span className="mt-1 rounded-full bg-white px-2 py-0.5 text-[8px] font-extrabold uppercase tracking-widest text-emerald-700 sm:text-[10px] lg:text-xs">
+                      Carga rápida
+                    </span>
+                  </div>
+                </div>
               </div>
             </motion.div>
           </motion.div>
@@ -592,7 +563,7 @@ function Showcase() {
             { value: "2T", label: "Capacidad" },
             { value: "24V", label: "Litio-ion" },
             { value: "1150mm", label: "Horquillas" },
-            { value: "180+", label: "Países" },
+            { value: "3", label: "Sucursales en Chile" },
           ].map((s) => (
             <div
               key={s.label}
@@ -619,7 +590,7 @@ const benefits = [
   {
     icon: ShieldCheck,
     title: "Calidad y respaldo HELI",
-    desc: "HELI es el #1 mundial en equipos de manejo de materiales. Más de 65 años de experiencia y presencia en 180 países.",
+    desc: "HELI es el #1 mundial en equipos de manejo de materiales. Más de 65 años de experiencia y sucursales en Santiago, Antofagasta y Copiapó.",
     stat: "+65 años",
     statLabel: "de experiencia",
   },
