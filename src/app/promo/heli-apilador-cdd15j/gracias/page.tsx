@@ -14,7 +14,7 @@ export default function GraciasApiladorCdd15jPage() {
     <PromoThankYou
       productSlug="heli-apilador-cdd15j"
       productName="Apilador eléctrico de litio HELI CDD15J-LI"
-      productImage="/assets/promo/heli-apilador-cdd15j-hero-dic26d.webp"
+      productImage="/assets/promo/heli-apilador-cdd15j-hero-dic26e.webp"
       productTagline="CDD15J-LI · Litio-ion 24V · $1.990.000 + IVA"
     />
   );
