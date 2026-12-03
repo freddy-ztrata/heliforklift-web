@@ -23,7 +23,6 @@ import {
   Building2,
   Fuel,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
 import HapeeForm from "@/components/shared/HapeeForm";
 
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-diesel-k2-25t-hero.webp";
@@ -59,38 +58,6 @@ function useCountdown(targetHours: number) {
   }, [targetHours]);
 
   return time;
-}
-
-// ============================================================
-// STOCK COUNTER — visualización de escasez (10 unidades)
-// ============================================================
-function StockCounter() {
-  const totalStock = 10;
-  const remainingStock = 7;
-
-  return (
-    <div className="flex flex-col items-center gap-2">
-      <div className="flex gap-1">
-        {Array.from({ length: totalStock }).map((_, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: i * 0.08 }}
-            className={cn(
-              "h-2 w-6 rounded-full transition-all",
-              i < remainingStock
-                ? "bg-heli-red shadow-[0_0_12px_rgba(206,20,45,0.6)]"
-                : "bg-steel-700"
-            )}
-          />
-        ))}
-      </div>
-      <p className="text-xs font-bold uppercase tracking-widest text-heli-red-light">
-        Solo {remainingStock} de {totalStock} disponibles
-      </p>
-    </div>
-  );
 }
 
 // ============================================================
@@ -256,15 +223,6 @@ function Hero() {
               </a>
             </motion.div>
 
-            {/* Stock counter */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-              className="mt-6"
-            >
-              <StockCounter />
-            </motion.div>
           </motion.div>
 
           {/* Imagen */}
@@ -599,7 +557,7 @@ function Showcase() {
             { value: "2.5T", label: "Capacidad" },
             { value: "4.7m", label: "Altura mástil" },
             { value: "Diesel", label: "Tipo motor" },
-            { value: "180+", label: "Países" },
+            { value: "3", label: "Sucursales en Chile" },
           ].map((s) => (
             <div
               key={s.label}
@@ -626,7 +584,7 @@ const benefits = [
   {
     icon: ShieldCheck,
     title: "Calidad y respaldo HELI",
-    desc: "HELI es el #1 mundial en montacargas industriales. Más de 65 años de experiencia y presencia en 180 países.",
+    desc: "HELI es el #1 mundial en montacargas industriales. Más de 65 años de experiencia y sucursales en Santiago, Antofagasta y Copiapó.",
     stat: "+65 años",
     statLabel: "de experiencia",
   },
