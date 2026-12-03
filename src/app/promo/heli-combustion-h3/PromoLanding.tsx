@@ -22,6 +22,7 @@ import {
   Container,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
 // Mejor foto del CPQYD25 que hay en el repo (campaña 2,5 t). Ninguna muestra
 // con claridad el cilindro de gas atrás.
@@ -256,21 +257,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <span className="font-heading text-xl leading-none sm:text-2xl">
-                  2,5 t
-                </span>
-                <span className="mt-1 text-center text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Gas/Bencina
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" big="2,5 t" mid="GAS / BENCINA" pill="Serie H3" bigSize="md" />
           </motion.div>
         </div>
 

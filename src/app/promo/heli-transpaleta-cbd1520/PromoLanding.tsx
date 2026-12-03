@@ -25,6 +25,7 @@ import {
   Wrench,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
 const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
@@ -242,36 +243,8 @@ function Hero() {
               />
             </div>
 
-            {/* Badge flotante — verde litio (grande y destacado) */}
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute -right-1 top-0 sm:right-2 sm:top-4 lg:-right-4"
-            >
-              <div className="relative">
-                <motion.span
-                  aria-hidden
-                  animate={{ scale: [1, 1.18, 1], opacity: [0.55, 0, 0.55] }}
-                  transition={{ duration: 2.4, repeat: Infinity }}
-                  className="absolute inset-0 rounded-full bg-emerald-400/60"
-                />
-                <div className="relative flex h-32 w-32 flex-col items-center justify-center rounded-full bg-gradient-to-br from-emerald-300 via-emerald-500 to-emerald-700 p-1.5 text-white shadow-[0_0_50px_rgba(16,185,129,0.65)] sm:h-44 sm:w-44 lg:h-52 lg:w-52">
-                  <div className="flex h-full w-full flex-col items-center justify-center rounded-full border-2 border-dashed border-white/70 bg-emerald-600/40 backdrop-blur-sm">
-                    <BatteryCharging className="h-6 w-6 sm:h-9 sm:w-9 lg:h-11 lg:w-11" />
-                    <span className="font-heading mt-0.5 text-[2.6rem] leading-none tracking-tight drop-shadow sm:text-6xl lg:text-7xl">
-                      24V
-                    </span>
-                    <span className="font-heading text-sm leading-none tracking-wider sm:mt-1 sm:text-xl lg:text-2xl">
-                      LITIO-ION
-                    </span>
-                    <span className="mt-1 rounded-full bg-white px-2 py-0.5 text-[8px] font-extrabold uppercase tracking-widest text-emerald-700 sm:text-[10px] lg:text-xs">
-                      Carga rápida
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="emerald" icon={BatteryCharging} big="24V" mid="LITIO-ION" pill="Carga rápida" />
           </motion.div>
         </div>
 
@@ -773,8 +746,9 @@ function ConversionForm() {
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-steel-300">
-              Solo <strong className="text-white">15 unidades disponibles</strong>{" "}
-              al Precio Especial por el mes de diciembre. Cuando se acaben, vuelve al precio regular.
+              Precio Especial por el mes de diciembre,{" "}
+              <strong className="text-white">según stock disponible</strong>.
+              Cuando se acabe el stock, vuelve al precio regular.
               Completa el formulario y te contactamos en menos de{" "}
               <strong className="text-white">2 horas hábiles</strong>.
             </p>

@@ -24,6 +24,7 @@ import {
   Leaf,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-electrica-hero-dic26.webp";
 const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-electrica-side-dic26.webp";
@@ -295,25 +296,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <CreditCard className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  12
-                </span>
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  CUOTAS
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Precio contado
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" icon={CreditCard} big="12" mid="CUOTAS" pill="Precio contado" />
           </motion.div>
         </div>
 

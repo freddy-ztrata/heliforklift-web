@@ -16,8 +16,9 @@ import {
   BatteryCharging,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero-dic26c.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero-dic26d.webp";
 const GALLERY = [
   {
     src: "/assets/promo/heli-apilador-cdd15j-lateral.webp",
@@ -191,22 +192,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-2 sm:right-2 sm:top-4"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl sm:h-32 sm:w-32">
-                <BatteryCharging className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  LITIO
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Litio-ion 24V
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="emerald" icon={BatteryCharging} big="24V" mid="LITIO-ION" pill="Carga rápida" />
           </motion.div>
         </div>
       </div>

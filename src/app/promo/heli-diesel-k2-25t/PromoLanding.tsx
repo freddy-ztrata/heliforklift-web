@@ -24,6 +24,7 @@ import {
   Fuel,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
 const PRODUCT_IMAGE_HERO = "/assets/promo/heli-diesel-k2-25t-hero.webp";
 const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-25t-side.webp";
@@ -141,7 +142,7 @@ function Hero() {
             >
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Stock limitado · Solo 10 unidades
+                Según stock disponible
               </span>
             </motion.div>
 
@@ -247,26 +248,8 @@ function Hero() {
               />
             </div>
 
-            {/* Badge flotante stock */}
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <Clock className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  ¡STOCK
-                </span>
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  LIMITADO!
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  10 unidades
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" big="2,5 t" mid="DIÉSEL" pill="Serie K2" bigSize="md" />
           </motion.div>
         </div>
 
@@ -766,9 +749,9 @@ function ConversionForm() {
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-steel-300">
-              Solo <strong className="text-white">10 unidades disponibles</strong>{" "}
-              a precio promocional. Cuando se acaben, vuelve al precio
-              regular. Completa el formulario y te contactamos en menos de{" "}
+              Precio promocional{" "}
+              <strong className="text-white">según stock disponible</strong>.
+              Cuando se acabe el stock, vuelve al precio regular. Completa el formulario y te contactamos en menos de{" "}
               <strong className="text-white">2 horas hábiles</strong>.
             </p>
 

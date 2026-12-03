@@ -24,9 +24,11 @@ import {
   Fuel,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd30.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-cpcd30.webp";
+const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd30-3-dic26d.webp";
+const PRODUCT_IMAGE_VIEW = "/assets/promo/heli-diesel-k2-cpcd30-2-dic26d.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-cpcd30-1-dic26d.webp";
 
 // ============================================================
 // COUNTDOWN — sentido de urgencia
@@ -246,21 +248,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <span className="font-heading text-2xl leading-none sm:text-3xl">
-                  3 t
-                </span>
-                <span className="mt-1 text-center text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  3.000 kg
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" big="3 t" mid="CPCD30" pill="3.000 kg" />
           </motion.div>
         </div>
 
@@ -691,7 +680,7 @@ function UseCases() {
         className="absolute right-[-10%] top-1/2 hidden h-[500px] w-[500px] -translate-y-1/2 lg:block"
       >
         <Image
-          src={PRODUCT_IMAGE_FRONT}
+          src={PRODUCT_IMAGE_VIEW}
           alt="Grúa Horquilla HELI Diesel K2 CPCD30-Q13K2 — vista frontal"
           fill
           quality={85}
