@@ -11,6 +11,7 @@ import {
   RotateCw,
   Droplets,
   Hand,
+  PackageOpen,
   Flame,
   Battery,
   BatteryCharging,
@@ -202,6 +203,11 @@ function Hero() {
 }
 
 const features = [
+  {
+    icon: PackageOpen,
+    title: "Para palets abiertos",
+    desc: "Pensado para trabajar con palets abiertos en bodega y centros de distribución.",
+  },
   {
     icon: Gauge,
     title: "Bomba de elevación potente",
