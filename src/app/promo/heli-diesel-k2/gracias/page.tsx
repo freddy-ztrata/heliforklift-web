@@ -16,7 +16,7 @@ export default function GraciasDieselK2Page() {
     <PromoThankYou
       productSlug="heli-diesel-k2"
       productName={PRODUCT_LABEL}
-      productImage="/assets/promo/heli-diesel-k2-cpcd25.webp"
+      productImage="/assets/promo/heli-diesel-k2-cpcd25-3-dic26d.webp"
       productTagline={PRODUCT_LABEL}
     />
   );

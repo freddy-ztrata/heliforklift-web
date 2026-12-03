@@ -22,43 +22,12 @@ import {
   Container,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
 // Mejor foto del CPQYD25 que hay en el repo (campaña 2,5 t). Ninguna muestra
 // con claridad el cilindro de gas atrás.
 const PRODUCT_IMAGE = "/assets/promo/heli-gasolina-25-hero.webp";
 const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-gasolina-25-side.webp";
-
-// ============================================================
-// COUNTDOWN — sentido de urgencia
-// ============================================================
-function useCountdown(targetHours: number) {
-  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
-
-  useEffect(() => {
-    const target = new Date();
-    target.setHours(target.getHours() + targetHours, 59, 59, 999);
-
-    const interval = setInterval(() => {
-      const now = new Date().getTime();
-      const diff = target.getTime() - now;
-
-      if (diff <= 0) {
-        setTime({ hours: 0, minutes: 0, seconds: 0 });
-        return;
-      }
-
-      const hours = Math.floor(diff / (1000 * 60 * 60));
-      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-      setTime({ hours, minutes, seconds });
-    }, 1000);
-
-    return () => clearInterval(interval);
-  }, [targetHours]);
-
-  return time;
-}
 
 // ============================================================
 // HERO — primer impacto
@@ -73,7 +42,6 @@ function Hero() {
   const imageScale = useTransform(scrollYProgress, [0, 1], [1, 1.15]);
   const textY = useTransform(scrollYProgress, [0, 1], [0, -100]);
 
-  const countdown = useCountdown(48);
 
   return (
     <section
@@ -93,7 +61,7 @@ function Hero() {
       />
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl flex-col px-4 py-6 sm:px-6 lg:px-8">
-        {/* Top bar — logo + countdown */}
+        {/* Top bar — logo */}
         <motion.div
           initial={{ y: -20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -114,19 +82,6 @@ function Hero() {
             />
           </Link>
 
-          <div className="flex items-center gap-3 rounded-full border border-heli-red/30 bg-heli-red/10 px-4 py-2 backdrop-blur">
-            <Clock className="h-4 w-4 text-heli-red-light" />
-            <span className="text-xs font-bold uppercase tracking-wider text-white">
-              Oferta termina en
-            </span>
-            <div className="flex items-center gap-1 font-mono text-sm font-bold text-heli-red-light">
-              <span>{String(countdown.hours).padStart(2, "0")}h</span>
-              <span>:</span>
-              <span>{String(countdown.minutes).padStart(2, "0")}m</span>
-              <span>:</span>
-              <span>{String(countdown.seconds).padStart(2, "0")}s</span>
-            </div>
-          </div>
         </motion.div>
 
         {/* Main hero content */}
@@ -256,21 +211,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <span className="font-heading text-xl leading-none sm:text-2xl">
-                  2,5 t
-                </span>
-                <span className="mt-1 text-center text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Gas/Bencina
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" big="2,5 t" mid="GAS / BENCINA" pill="Serie H3" bigSize="md" />
           </motion.div>
         </div>
 

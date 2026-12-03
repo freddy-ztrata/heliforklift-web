@@ -16,7 +16,6 @@ import {
   Mail,
   Check,
   Flame,
-  Clock,
   Zap,
   Award,
   TrendingDown,
@@ -24,41 +23,11 @@ import {
   Fuel,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd25.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-cpcd25.webp";
-
-// ============================================================
-// COUNTDOWN — sentido de urgencia
-// ============================================================
-function useCountdown(targetHours: number) {
-  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
-
-  useEffect(() => {
-    const target = new Date();
-    target.setHours(target.getHours() + targetHours, 59, 59, 999);
-
-    const interval = setInterval(() => {
-      const now = new Date().getTime();
-      const diff = target.getTime() - now;
-
-      if (diff <= 0) {
-        setTime({ hours: 0, minutes: 0, seconds: 0 });
-        return;
-      }
-
-      const hours = Math.floor(diff / (1000 * 60 * 60));
-      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-      setTime({ hours, minutes, seconds });
-    }, 1000);
-
-    return () => clearInterval(interval);
-  }, [targetHours]);
-
-  return time;
-}
+const PRODUCT_IMAGE_FRONT = "/assets/promo/heli-diesel-k2-cpcd25-3-dic26d.webp";
+const PRODUCT_IMAGE_VIEW = "/assets/promo/heli-diesel-k2-cpcd25-2-dic26d.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-diesel-k2-cpcd25-1-dic26d.webp";
 
 // ============================================================
 // HERO — primer impacto
@@ -73,7 +42,6 @@ function Hero() {
   const imageScale = useTransform(scrollYProgress, [0, 1], [1, 1.15]);
   const textY = useTransform(scrollYProgress, [0, 1], [0, -100]);
 
-  const countdown = useCountdown(48);
 
   return (
     <section
@@ -93,7 +61,7 @@ function Hero() {
       />
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl flex-col px-4 py-6 sm:px-6 lg:px-8">
-        {/* Top bar — logo + countdown */}
+        {/* Top bar — logo */}
         <motion.div
           initial={{ y: -20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -114,19 +82,6 @@ function Hero() {
             />
           </Link>
 
-          <div className="flex items-center gap-3 rounded-full border border-heli-red/30 bg-heli-red/10 px-4 py-2 backdrop-blur">
-            <Clock className="h-4 w-4 text-heli-red-light" />
-            <span className="text-xs font-bold uppercase tracking-wider text-white">
-              Oferta termina en
-            </span>
-            <div className="flex items-center gap-1 font-mono text-sm font-bold text-heli-red-light">
-              <span>{String(countdown.hours).padStart(2, "0")}h</span>
-              <span>:</span>
-              <span>{String(countdown.minutes).padStart(2, "0")}m</span>
-              <span>:</span>
-              <span>{String(countdown.seconds).padStart(2, "0")}s</span>
-            </div>
-          </div>
         </motion.div>
 
         {/* Main hero content */}
@@ -141,7 +96,7 @@ function Hero() {
             >
               <Flame className="h-3.5 w-3.5 text-heli-yellow" />
               <span className="text-xs font-bold uppercase tracking-widest text-heli-yellow">
-                Últimas 15 unidades · Stock inmediato
+                Según stock disponible
               </span>
             </motion.div>
 
@@ -246,25 +201,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-heli-red text-white shadow-2xl sm:h-32 sm:w-32">
-                <Clock className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  ¡15
-                </span>
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  UNIDADES!
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Limitadas
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="red" big="2,5 t" mid="CPCD25" pill="2.500 kg" bigSize="md" />
           </motion.div>
         </div>
 
@@ -695,7 +633,7 @@ function UseCases() {
         className="absolute right-[-10%] top-1/2 hidden h-[500px] w-[500px] -translate-y-1/2 lg:block"
       >
         <Image
-          src={PRODUCT_IMAGE_FRONT}
+          src={PRODUCT_IMAGE_VIEW}
           alt="Grúa Horquilla HELI Diesel K2 CPCD25-Q13K2 — vista frontal"
           fill
           quality={85}
@@ -782,8 +720,8 @@ function ConversionForm() {
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-steel-300">
-              Solo <strong className="text-white">15 unidades disponibles</strong>{" "}
-              del CPCD25-Q13K2, a{" "}
+              CPCD25-Q13K2{" "}
+              <strong className="text-white">según stock disponible</strong>, a{" "}
               <strong className="text-white">$11.490.000 + IVA</strong>.
               Alianza con Progreso: tasa especial y primera cuota en 2027.
               Completa el formulario y te contactamos en menos de{" "}

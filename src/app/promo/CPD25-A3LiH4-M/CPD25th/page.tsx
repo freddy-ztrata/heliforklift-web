@@ -14,7 +14,7 @@ export default function GraciasH4Electrica25tPage() {
     <PromoThankYou
       productSlug="CPD25-A3LiH4-M"
       productName="Grúa Horquilla Eléctrica HELI Serie H4 2.5T (CPD25-A3LiH4-M)"
-      productImage="/assets/promo/heli-h4-electrica-hero-dic26.webp"
+      productImage="/assets/promo/heli-h4-cpd25-1-dic26d.webp"
       productTagline="HELI H4 · Litio-ion 80V · 2.5T"
     />
   );

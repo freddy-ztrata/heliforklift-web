@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://heliforklift.cl/promo/heli-diesel-k2-cpcd30",
     images: [
       {
-        url: "/assets/promo/heli-diesel-k2-cpcd30.webp",
+        url: "/assets/promo/heli-diesel-k2-cpcd30-3-dic26d.webp",
         width: 1080,
         height: 1080,
         alt: "Grúa Horquilla HELI Diesel K2 CPCD30-Q13K2 — 3 toneladas (3.000 kg)",

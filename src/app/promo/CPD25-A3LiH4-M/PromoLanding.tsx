@@ -24,11 +24,13 @@ import {
   Leaf,
 } from "lucide-react";
 import HapeeForm from "@/components/shared/HapeeForm";
+import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-electrica-hero-dic26.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-electrica-side-dic26.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-h4-cpd25-1-dic26d.webp";
+const PRODUCT_IMAGE_VIEW = "/assets/promo/heli-h4-cpd25-3-dic26d.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-h4-cpd25-2-dic26d.webp";
 
-const OFFER_STOCK = "10 unidades o hasta agotar stock";
+const OFFER_STOCK = "Según stock disponible";
 
 // ============================================================
 // OFFER STRIP — cotización (sin precio publicado) y stock
@@ -282,22 +284,8 @@ function Hero() {
               />
             </div>
 
-            <motion.div
-              initial={{ scale: 0, rotate: -10 }}
-              animate={{ scale: 1, rotate: -8 }}
-              transition={{ delay: 1, type: "spring", stiffness: 200 }}
-              className="absolute right-0 top-4 sm:right-4 sm:top-8"
-            >
-              <div className="flex h-24 w-24 flex-col items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl sm:h-32 sm:w-32">
-                <BatteryCharging className="h-5 w-5 sm:h-6 sm:w-6" />
-                <span className="font-heading text-base leading-none sm:text-lg">
-                  LITIO
-                </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider sm:text-xs">
-                  Litio-ion 80V
-                </span>
-              </div>
-            </motion.div>
+
+            <HeroBadge tone="emerald" icon={BatteryCharging} big="80V" mid="LITIO-ION" pill="Carga rápida" />
           </motion.div>
         </div>
 
@@ -616,7 +604,7 @@ const benefits = [
   {
     icon: Banknote,
     title: "Cotiza tu precio",
-    desc: "Pide la cotización de tu grúa eléctrica H4 2.5T y un ejecutivo te responde en menos de 2 horas hábiles. 10 unidades o hasta agotar stock.",
+    desc: "Pide la cotización de tu grúa eléctrica H4 2.5T y un ejecutivo te responde en menos de 2 horas hábiles. Según stock disponible.",
     stat: "< 2 h",
     statLabel: "de respuesta",
   },
@@ -637,9 +625,9 @@ const benefits = [
   {
     icon: Truck,
     title: "Entrega inmediata",
-    desc: "Stock disponible en Chile para entrega rápida. 10 unidades o hasta agotar stock.",
-    stat: "10 un.",
-    statLabel: "o hasta agotar stock",
+    desc: "Entrega rápida en Chile, según stock disponible.",
+    stat: "Rápida",
+    statLabel: "según stock disponible",
   },
 ];
 
@@ -728,7 +716,7 @@ function UseCases() {
         className="absolute right-[-10%] top-1/2 hidden h-[500px] w-[500px] -translate-y-1/2 lg:block"
       >
         <Image
-          src={PRODUCT_IMAGE_HERO}
+          src={PRODUCT_IMAGE_VIEW}
           alt="Grúa Horquilla Eléctrica HELI Serie H4 2.5T — vista lateral"
           fill
           quality={85}
