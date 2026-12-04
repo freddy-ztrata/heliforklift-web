@@ -494,7 +494,7 @@ function Showcase() {
             { value: "2.500 kg", label: "Capacidad" },
             { value: "4.700", label: "Altura mm" },
             { value: "Quanchai", label: "Motor" },
-            { value: "3", label: "Sucursales en Chile" },
+            { value: "1.220 mm", label: "Horquillas" },
           ].map((s) => (
             <div
               key={s.label}

@@ -489,7 +489,7 @@ function Showcase() {
             { value: "2T", label: "Capacidad" },
             { value: "24V", label: "Litio-ion" },
             { value: "1150mm", label: "Horquillas" },
-            { value: "3", label: "Sucursales en Chile" },
+            { value: "550 y 685 mm", label: "Ancho" },
           ].map((s) => (
             <div
               key={s.label}
