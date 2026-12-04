@@ -618,7 +618,7 @@ const featuredOffers = [
     eyebrow: "Transpaleta eléctrica",
     name: "HELI CBD15/20",
     tagline: "Movimiento ágil de pallets en bodega, retail y logística interior.",
-    image: "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp",
+    image: "/assets/promo/heli-transpaleta-cbd1520-hero-dic26e.webp",
     offer: "100% eléctrica · hasta 2 toneladas",
     specs: [
       "Capacidad hasta 2.000 kg",
