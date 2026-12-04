@@ -11,6 +11,7 @@ import {
   RotateCw,
   Droplets,
   Hand,
+  PackageOpen,
   Flame,
   Battery,
   BatteryCharging,
@@ -18,7 +19,7 @@ import {
 import HapeeForm from "@/components/shared/HapeeForm";
 import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero-dic26d.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-apilador-cdd15j-hero-dic26e.webp";
 const GALLERY = [
   {
     src: "/assets/promo/heli-apilador-cdd15j-lateral.webp",
@@ -183,7 +184,7 @@ function Hero() {
             <div className="relative h-full w-full overflow-hidden rounded-3xl">
               <Image
                 src={PRODUCT_IMAGE_HERO}
-                alt="Apilador eléctrico de litio HELI CDD15J-LI, vista 3/4"
+                alt="Apilador eléctrico de litio HELI CDD15J-LI, vista 3/4 posterior"
                 fill
                 priority
                 quality={90}
@@ -202,6 +203,11 @@ function Hero() {
 }
 
 const features = [
+  {
+    icon: PackageOpen,
+    title: "Para palets abiertos",
+    desc: "Pensado para trabajar con palets abiertos en bodega y centros de distribución.",
+  },
   {
     icon: Gauge,
     title: "Bomba de elevación potente",

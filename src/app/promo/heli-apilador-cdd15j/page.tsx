@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "https://heliforklift.cl/promo/heli-apilador-cdd15j",
     images: [
       {
-        url: "/assets/promo/heli-apilador-cdd15j-og-dic26d.jpg",
+        url: "/assets/promo/heli-apilador-cdd15j-og-dic26e.jpg",
         width: 1200,
         height: 630,
         alt: "Apilador eléctrico HELI CDD15J-LI",

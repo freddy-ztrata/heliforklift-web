@@ -26,8 +26,8 @@ import {
 import HapeeForm from "@/components/shared/HapeeForm";
 import HeroBadge from "../_shared/HeroBadge";
 
-const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
-const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26b.webp";
+const PRODUCT_IMAGE_HERO = "/assets/promo/heli-transpaleta-cbd1520-hero-dic26e.webp";
+const PRODUCT_IMAGE_SIDE = "/assets/promo/heli-transpaleta-cbd1520-side-dic26e.webp";
 
 // ============================================================
 // HERO — primer impacto
