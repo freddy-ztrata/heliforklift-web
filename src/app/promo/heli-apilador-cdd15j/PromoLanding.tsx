@@ -244,7 +244,7 @@ const stats = [
   { value: "1.500 kg", label: "Capacidad" },
   { value: "3.500 mm", label: "Altura" },
   { value: "24V", label: "Litio-ion" },
-  { value: "4.700 mm", label: "Mástil triple" },
+  { value: "3.500 mm", label: "Mástil triple" },
 ];
 
 function FeaturesGrid() {
