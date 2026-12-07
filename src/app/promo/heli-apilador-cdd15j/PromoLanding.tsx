@@ -242,7 +242,6 @@ const features = [
 
 const stats = [
   { value: "1.500 kg", label: "Capacidad" },
-  { value: "3.500 mm", label: "Altura" },
   { value: "24V", label: "Litio-ion" },
   { value: "3.500 mm", label: "Mástil triple" },
 ];
@@ -296,7 +295,7 @@ function FeaturesGrid() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.6 }}
-          className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-6"
+          className="mt-12 grid grid-cols-3 gap-3 sm:gap-6"
         >
           {stats.map((s) => (
             <div
